@@ -48,7 +48,7 @@ Hands-on systems and network engineer with a multi-decade background in IT instr
 
 | Domain | Credentials |
 | :--- | :--- |
-| **Cisco Networking Academy** | Ethical Hacker , Networking Basics |
+| **Cisco Networking Academy** | Ethical Hacker , Networking Basics , Network Defense  (NetDef) |
 | **Linux Foundation** | Linux Kernel Development, Cybersecurity Essentials, Introduction to Kubernetes |
 | **Quality & Auditing** | ISO 9001:2015 Lead Auditor |
 

@@ -54,6 +54,9 @@ Hands-on systems and network engineer with a multi-decade background in IT instr
 
 ---
 
+
+<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="e8125c27-ec51-45dd-ac19-4c2cc90fe3a9" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+
 ### Connect
 
 * **GitHub:** [github.com/hansolo5589-hub](https://github.com/hansolo5589-hub)

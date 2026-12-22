@@ -50,12 +50,53 @@ Hands-on systems and network engineer with a multi-decade background in IT instr
 | :--- | :--- |
 | **Cisco Networking Academy** | Ethical Hacker , Networking Basics , Network Defense  (NetDef) |
 | **Linux Foundation** | Linux Kernel Development, Cybersecurity Essentials, Introduction to Kubernetes |
+| **Fortinet** | NSE 1, NSE 2, NSE 3 Certified in Cybersecurity |
 | **Quality & Auditing** | ISO 9001:2015 Lead Auditor |
 
 ---
 
 
-<div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="e8125c27-ec51-45dd-ac19-4c2cc90fe3a9" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+<p align="left">
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" width="105" alt="Cisco Ethical Hacker" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" width="105" alt="Cisco Network Defense" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/af8c6b4e-fc31-47c4-8dcb-eb7a2065dc5b/I2CS__1_.png" width="105" alt="Cisco Introduction to Cybersecurity" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" width="105" alt="Cisco Networking Basics" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/c6d2f560-62c8-4b89-a825-aa982fdafed7/blob" width="105" alt="Linux Foundation LFD103 Linux Kernel Development" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/4b5a8636-c554-482d-bbdc-7925fb3624c3/blob" width="105" alt="Linux Foundation LFS158 Introduction to Kubernetes" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/e79f9317-b3f7-4b57-a859-f24d5f25fe36/blob" width="105" alt="Linux Foundation LFC108 Cybersecurity Essentials" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/0dc7965b-8507-4312-9c12-1add6c50fa49/blob" width="105" alt="Fortinet NSE 1 Certified" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/a30952f3-f354-4233-b02a-690ffe95d190/blob" width="105" alt="Fortinet NSE 2 Certified" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/7ca06297-1543-4ed2-b9fc-7f0af8635700/blob" width="105" alt="Fortinet NSE 3 Certified" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/86f2702d-4c21-4d3a-af71-f581a9e62e12/blob" width="105" alt="Credly Verified Badge 11" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/4fc5467f-f84d-43e6-b823-13b6be3e80f6/blob" width="105" alt="Credly Verified Badge 12" />
+  </a>
+  <a href="https://credly.com" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/453a3ef3-b400-4840-91b1-2f1f5157e015/blob" width="105" alt="Credly Verified Badge 13" />
+  </a>
+</p>
 
 ### Connect
 
